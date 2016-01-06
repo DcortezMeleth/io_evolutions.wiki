@@ -5,9 +5,9 @@ Projekt jest implementacją EMAS (Evolutionary Multiagent Systems) w środowisku
 na AGH. 
 
 ## Dokumenty
-[Podręcznik użytkownika](Podręcznik-developera)
+[Podręcznik użytkownika](Podręcznik-użytkownika)
 
-[Podręcznik developera](developer_guide.md?raw=true)
+[Podręcznik developera](Podręcznik-developera)
 
 [Manual frameworka Watchmaker](http://watchmaker.uncommons.org/manual/index.html)
 

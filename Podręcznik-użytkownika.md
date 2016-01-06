@@ -1,6 +1,3 @@
-# Podręcznik użytownika
-
-
 ## Budowanie i uruchomienie
 
 W naszym projekcie do budowania artefaktów wykorzystaliśmy _gradle_.

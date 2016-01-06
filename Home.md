@@ -5,7 +5,7 @@ Projekt jest implementacją EMAS (Evolutionary Multiagent Systems) w środowisku
 na AGH. 
 
 ## Dokumenty
-[Podręcznik użytkownika](user_guide.md?raw=true)
+[Podręcznik użytkownika](Podręcznik-developera)
 
 [Podręcznik developera](developer_guide.md?raw=true)
 

@@ -12,7 +12,7 @@ java -jar build\libs\evolutions-1.0-SNAPSHOT.jar
 ```
 
 Naszym oczom powinien się wtedy ukazać działający applet w formie jak poniżej.
-![EMASApplet](https://github.com/DcortezMeleth/io_evolutions/tree/master/docs/images/EMASApplet.png)
+![EMASApplet](https://github.com/DcortezMeleth/io_evolutions/blob/master/docs/images/EMASApplet.png)
 
 Przed rozpoczęciem eksperymentu należy ustawić jego parametry które znajdują się w górnej części okna.
 Są to po koleji:

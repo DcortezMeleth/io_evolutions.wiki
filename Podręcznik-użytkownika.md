@@ -27,16 +27,16 @@ Od tego momenetu możemy na bieżąco śledzić jego postępy. Widoczne są one 
 parametrów.
 
 Pierwsza z kart pokazuje nam najlepszego kandydata w danym momencie.
-![EMASApplet](https://github.com/DcortezMeleth/io_evolutions/tree/master/docs/images/EMASApplet_fittest.png)
+![EMASApplet](https://github.com/DcortezMeleth/io_evolutions/blob/master/docs/images/EMASApplet_fittest.png)
 
 Druga pokazuje wykres na którym widać jak zmienia się wartość funkcji dopasowania (fitness) w czasie.
-![EMASApplet](https://github.com/DcortezMeleth/io_evolutions/tree/master/docs/images/EMASApplet_example.png)
+![EMASApplet](https://github.com/DcortezMeleth/io_evolutions/blob/master/docs/images/EMASApplet_example.png)
 
 Trzecia daje nam podgląd na to jaki fitness osiągnął najlepszy osobnik na każdej z wysp.
-![EMASApplet](https://github.com/DcortezMeleth/io_evolutions/tree/master/docs/images/EMASApplet_islands.png)
+![EMASApplet](https://github.com/DcortezMeleth/io_evolutions/blob/master/docs/images/EMASApplet_islands.png)
 
 Ostatnia z kart pokazuje nam aktualne zużycie pamięci przez JVM.
-![EMASApplet](https://github.com/DcortezMeleth/io_evolutions/tree/master/docs/images/EMASApplet_jvm.png)
+![EMASApplet](https://github.com/DcortezMeleth/io_evolutions/blob/master/docs/images/EMASApplet_jvm.png)
 
 ### Uruchomienie konsolowe
 

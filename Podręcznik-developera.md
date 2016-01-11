@@ -104,25 +104,17 @@ zwracać wartość liczbową określającą wartość naszego kandydata.
 Druga, `isNatural`, która zwraca `true` jeśli chcemy maksymalizować nasz problem, a `false` w przypadku gdy szukamy 
 minimum.
 
-## Eksperyment
-
-Sam eksperyment konsolowy jest prosty w implementacji. O tym jak go stworzyć można przeczytać w manualu _Watchmakera_,
-lub wzorować się na klasie `Experiment`. 
-
-Modyfikacji appletu można dokonać w klasie `EMASApplet`. Nowe slidery oraz przyciski możemy łątwo dodać wzorując się 
-na już istniejących. Jeśli natomiast chcemy stworzyć nowy applet, polecam rozszerzyć w tym celu klase _Watchmakera_, 
-`AbstractExampleApplet`.
-
 ## Obserwatory
 
 Dają nam one możliwość wglądu w populację przy każdej epoce oraz zalogowania pewnych parametrów. W celu stworzenia 
 nowego obserwatora musimy rozszerzyć klasę `IslandEvolutionObserver<T>` gdy korzystamy z silnika wyspowego
 lub `EvolutionObserver<T>` gdy wykorzystujemy silnik pojedynczy. 
 
+W projekcie znajdują się w pakiecie `observers`.
+
 Do rozszerzenia mamy wtedy odpowiednio 2 lub 1 metodę. 1 z nich odpowiada za update populacji jednego silnika.
 W obserwatorze wyspowym dodatkową metodą jest wspólna dla wszystkich wysp (silników).
-Obserwatory te możemy tworzyć zarówno jako pełnoprawne klasy jak i jako anonimowe. Przykład tych drugich, oraz tego w
-którym miejscu należy je ustawić w eksperymencie znajdują się w klasie `Experiment`.
+Obserwatory te możemy tworzyć zarówno jako pełnoprawne klasy jak i jako obiekty anonimowe. Poniżej przykład implementacji klasy obserwatora.
 
 Poniżej przykład.
 ```java
@@ -142,3 +134,12 @@ islandEvolution.addEvolutionObserver(new IslandEvolutionObserver<FloatGenotype>(
     }
 });
 ```
+
+## Eksperyment
+
+Sam eksperyment konsolowy jest prosty w implementacji. O tym jak go stworzyć można przeczytać w manualu _Watchmakera_,
+lub wzorować się na klasie `Experiment`. 
+
+Modyfikacji appletu można dokonać w klasie `EMASApplet`. Nowe slidery oraz przyciski możemy łątwo dodać wzorując się 
+na już istniejących. Jeśli natomiast chcemy stworzyć nowy applet, polecam rozszerzyć w tym celu klase _Watchmakera_, 
+`AbstractExampleApplet`.

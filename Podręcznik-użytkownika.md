@@ -12,7 +12,7 @@ java -jar build\libs\evolutions-1.0-SNAPSHOT.jar
 ```
 
 Naszym oczom powinien się wtedy ukazać działający applet w formie jak poniżej.
-![EMASApplet](https://github.com/DcortezMeleth/io_evolutions/tree/master/docs/images/EMASApplet.png?raw=true)
+![EMASApplet](https://github.com/DcortezMeleth/io_evolutions/tree/master/docs/images/EMASApplet.png)
 
 Przed rozpoczęciem eksperymentu należy ustawić jego parametry które znajdują się w górnej części okna.
 Są to po koleji:
@@ -27,16 +27,16 @@ Od tego momenetu możemy na bieżąco śledzić jego postępy. Widoczne są one 
 parametrów.
 
 Pierwsza z kart pokazuje nam najlepszego kandydata w danym momencie.
-![EMASApplet](https://github.com/DcortezMeleth/io_evolutions/tree/master/docs/images/EMASApplet_fittest.png?raw=true)
+![EMASApplet](https://github.com/DcortezMeleth/io_evolutions/tree/master/docs/images/EMASApplet_fittest.png)
 
 Druga pokazuje wykres na którym widać jak zmienia się wartość funkcji dopasowania (fitness) w czasie.
-![EMASApplet](https://github.com/DcortezMeleth/io_evolutions/tree/master/docs/images/EMASApplet_example.png?raw=true)
+![EMASApplet](https://github.com/DcortezMeleth/io_evolutions/tree/master/docs/images/EMASApplet_example.png)
 
 Trzecia daje nam podgląd na to jaki fitness osiągnął najlepszy osobnik na każdej z wysp.
-![EMASApplet](https://github.com/DcortezMeleth/io_evolutions/tree/master/docs/images/EMASApplet_islands.png?raw=true)
+![EMASApplet](https://github.com/DcortezMeleth/io_evolutions/tree/master/docs/images/EMASApplet_islands.png)
 
 Ostatnia z kart pokazuje nam aktualne zużycie pamięci przez JVM.
-![EMASApplet](https://github.com/DcortezMeleth/io_evolutions/tree/master/docs/images/EMASApplet_jvm.png?raw=true)
+![EMASApplet](https://github.com/DcortezMeleth/io_evolutions/tree/master/docs/images/EMASApplet_jvm.png)
 
 ### Uruchomienie konsolowe
 
